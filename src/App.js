@@ -674,10 +674,10 @@ export default function App() {
         <div style={{ display: "flex", gap: 8, marginTop: 8, flexWrap: "wrap" }}>
           <button onClick={resetActivePoints}>このモードだけリセット</button>
           <button onClick={resetMeasure}>測定だけリセット</button>
-
           <button onClick={resetAll}>全リセット</button>
           <button onClick={clearResultOnly}>結果画像だけ消す</button>
         </div>
+
 
 
         <div>px距離: {pixelDistance ? fmt(pixelDistance, 1) : "--"}</div>
